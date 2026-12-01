@@ -32,5 +32,4 @@ A faixa 1 explica o título: se Deus conhece o caminho antes dos meus passos, a 
 
 Gabriel Carmacio Urias — [github.com/gcarmacio](https://github.com/gcarmacio)
 
-<img width="557" height="795" alt="Captura de tela 2026-12-01 125313" src="https://github.com/user-attachments/assets/bdfb2558-48af-4c13-b165-3d2d6acea940" />
 
