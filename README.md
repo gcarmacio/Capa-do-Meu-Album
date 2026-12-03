@@ -2,6 +2,9 @@
 
 Capa e conceito de um álbum fictício de 5 faixas, criado como projeto do curso técnico de Informática para Internet. A proposta era resumir quem eu sou hoje em um disco: a capa mostra a minha identidade visual e cada faixa conta um pedaço da minha história.
 
+<img src="./capa-do-album.png" alt="Capa do Álbum">
+<a href="./capa-do-album.png">Clique aqui para abrir o arquivo em uma nova aba</a>
+
 ## A capa
 
 | Elemento | Escolha |
